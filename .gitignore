@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Dependencies and build output
+node_modules/
+build/
+dist/
+
+# Dataset downloaded for a refresh (see the README)
+movies.zip
+movies.csv
+
+# OS files
+.DS_Store
+Thumbs.db
